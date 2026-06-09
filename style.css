@@ -1,0 +1,105 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background-color:#111;
+    color:white;
+}
+
+nav{
+    background-color:black;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+}
+
+nav h1{
+    color:orange;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background-color:#1a1a1a;
+}
+
+.hero h2{
+    font-size:3rem;
+    color:orange;
+    margin-bottom:20px;
+}
+
+.hero p{
+    margin-bottom:20px;
+}
+
+button{
+    background-color:orange;
+    color:black;
+    border:none;
+    padding:12px 25px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 50px;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:orange;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background-color:#222;
+    padding:20px;
+    border-radius:10px;
+    width:250px;
+    text-align:center;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:orange;
+}
+
+#contact{
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background-color:black;
+}
+.card:hover{
+    transform:translateY(-10px);
+}
+button:hover{
+    opacity:0.8;
+}
